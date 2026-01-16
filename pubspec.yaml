@@ -49,6 +49,7 @@ dependencies:
   intl: ^0.20.2
   build_runner:
   translator_plus:
+  permission_handler:
 dev_dependencies:
   flutter_test:
     sdk: flutter
